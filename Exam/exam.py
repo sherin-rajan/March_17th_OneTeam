@@ -1,4 +1,4 @@
-"""#qns 1
+#qns 1
 even_numbers=[x for x in range(1,21) if x%2==0]
 print(even_numbers)
 
@@ -44,7 +44,7 @@ sorted_dict={}
 for name in names:
   sorted_dict[name]=s[name]
 
-print(sorted_dict)"""
+print(sorted_dict)
 
 #qns 3 - OOP
 class Student:
@@ -145,7 +145,26 @@ for i in range(1,n+1):
     print(r,end=" ")
   print()
 
+s = {
+    "Arun": 78,
+    "Meera": 92,
+    "Rahul": 65,
+    "Anu": 88,
+    "Vishnu": 45,
+    "Sneha": 95
+}
+n=[]
+for i in s:
+   n.append(i)
 
+l=len(n)
+for i in range(l):
+   for j in range(l-i-1):
+      if s[n[j]]>s[n[j+1]]:
+         n[j],n[j+1]=n[j+1],n[j]
+for i in n:
+   print(i,":",s[i])
+        
 
 
 
